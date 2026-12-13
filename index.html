@@ -2,11 +2,9 @@
 <head>
 <title>My First Page</title>
 
-<!-- Шрифт Sofia для заголовка -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia&display=swap">
 
 <style>
-    /* Фон */
     body {
         background-color: #0a1122;
         margin: 0;
@@ -14,7 +12,6 @@
         overflow: hidden;
     }
 
-    /* Контейнер с картинкой по центру */
     #hello_image {
         position: absolute;
         top: 50%;
@@ -24,7 +21,6 @@
         z-index: 1;
     }
 
-    /* Анимация вращения */
     .rotate {
         animation: rotation 18s infinite linear;
     }
@@ -34,7 +30,6 @@
         to { transform: rotate(359deg); }
     }
 
-    /* Текст Hello World по центру поверх картинки */
     .centered {
         position: absolute;
         top: 50%;
@@ -53,7 +48,6 @@
         cursor: pointer;
     }
 
-    /* Текст Happy New Year */
     #demo {
         position: absolute;
         top: 10%;
@@ -69,7 +63,6 @@
 </style>
 
 <script>
-    // Функция для включения музыки
     var flag = false;
     function playAudio(url) {
         if (!flag) {
@@ -83,21 +76,17 @@
 </head>
 <body>
 
-    <!-- Картинка с классом rotate -->
     <div id="hello_image">
         <img src="images/word.jpg" class="rotate" width="400" height="auto">
     </div>
 
-    <!-- Текст Hello World (музыка при клике) -->
     <div class="centered"> 
         <h1 onclick="playAudio('images/song.mp3')">Hello, World!</h1>
     </div>
 
-    <!-- Место для текста Happy New Year -->
     <p id="demo"></p>
 
     <script>
-        // По клику на картинку появляется надпись
         document.getElementById("hello_image").addEventListener("click", function() {
             document.getElementById("demo").innerHTML = "Happy New Year!";
         });
